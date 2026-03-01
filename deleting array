@@ -1,0 +1,22 @@
+Program:
+public class deletingarray {
+    public static void main(String[] args) {
+        int arr[]={10,20,30,40,50};
+        int index=2;
+        for(int i=index;i<arr.length-1;i++){
+            arr[i]=arr[i+1];
+        }
+        System.out.println("Array after deletion: ");
+        for(int i=0;i<arr.length-1;i++){
+            System.out.println(arr[i]+" ");
+        }
+    }
+}
+
+Output:
+Array after deletion: 
+10 
+20
+40
+50
+  
